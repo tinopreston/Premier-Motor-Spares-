@@ -17,137 +17,145 @@ export const CATEGORIES: ProductCategory[] = [
     id: "cat_brakes",
     name: "Brake Pads & Braking Systems",
     slug: "brake-pads-braking-systems",
-    description: "Premium ceramic & semi-metallic brake pads, rotors, drums, and brake fluid for guaranteed stopping power.",
-    image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80",
+    description: "Reliable braking parts for safer stopping power.",
+    image: "https://i.pinimg.com/1200x/44/94/44/449444d0f501976c4fff49b947e5a29f.jpg",
     partsCount: 240
   },
   {
     id: "cat_bearings",
     name: "Bearings",
     slug: "bearings",
-    description: "High-grade wheel bearings, tensioner bearings, and hub units designed to withstand the toughest road conditions.",
-    image: "https://images.unsplash.com/photo-1530124566582-ab6ad8983b00?auto=format&fit=crop&w=600&q=80",
+    description: "Precision bearings for smooth and reliable movement.",
+    image: "https://i.pinimg.com/736x/52/73/81/5273816c86271b3abcee0d3c181951b3.jpg",
     partsCount: 180
   },
   {
     id: "cat_cooling",
     name: "Cooling System Solutions",
     slug: "cooling-system-solutions",
-    description: "Keep your engine temperature regulated with premium radiators, water pumps, thermostats, and coolants.",
-    image: "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=600&q=80",
+    description: "Radiators, fans, hoses, and cooling components.",
+    image: "https://i.pinimg.com/736x/94/43/34/94433432f3b4a49ff067fe7b4f197973.jpg",
     partsCount: 155
   },
   {
     id: "cat_belts",
     name: "Fan Belts",
     slug: "fan-belts",
-    description: "Heavy-duty serpentine belts, timing belts, and V-belts crafted from reinforced rubber for reliable drive power.",
-    image: "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=600&q=80",
+    description: "Durable belts for reliable engine performance.",
+    image: "https://i.pinimg.com/736x/a4/9e/f6/a49ef66ba43945d4df96f7077a9cd5d4.jpg",
     partsCount: 95
   },
   {
     id: "cat_coils",
     name: "Ignition Coils",
     slug: "ignition-coils",
-    description: "High-performance ignition coils and spark plugs engineered to deliver uniform firing and optimize engine fuel efficiency.",
-    image: "https://images.unsplash.com/photo-1625047509168-a402d2f237af?auto=format&fit=crop&w=600&q=80",
+    description: "Quality ignition parts for strong engine spark.",
+    image: "https://i.pinimg.com/1200x/44/c4/34/44c434baea8e672a0df1209fac87666f.jpg",
     partsCount: 120
   },
   {
     id: "cat_tail_lamps",
     name: "Tail Lamps & Body Parts",
     slug: "tail-lamps-body-parts",
-    description: "OEM and premium aftermarket tail lamps, headlights, side mirrors, and bumper accessories for major vehicle models.",
-    image: "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=80",
+    description: "Replacement lamps and body parts for a clean finish.",
+    image: "https://i.pinimg.com/1200x/74/aa/e0/74aae058d5dc06302343be82cea8466a.jpg",
     partsCount: 310
   },
   {
     id: "cat_filters",
     name: "Filters",
     slug: "filters",
-    description: "Essential oil, air, fuel, and cabin air filters to protect your engine block and guarantee clean interior ventilation.",
-    image: "https://images.unsplash.com/photo-1616422285623-13ff0162193c?auto=format&fit=crop&w=600&q=80",
+    description: "Air, oil, and fuel filters for engine protection.",
+    image: "https://i.pinimg.com/736x/05/13/40/051340d455a5b182014e5cc4fabf578a.jpg",
     partsCount: 420
   },
   {
     id: "cat_batteries",
     name: "Batteries",
     slug: "batteries",
-    description: "Maintenance-free automotive batteries with high cold cranking amps (CCA) for dependable fast seasonal starting.",
-    image: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80",
+    description: "Reliable battery options for dependable starting power.",
+    image: "https://i.pinimg.com/736x/6e/5e/ee/6e5eee034a9533fc4f9c0d577f77fdbd.jpg",
     partsCount: 45
   },
   {
     id: "cat_suspension",
     name: "Suspension Parts",
     slug: "suspension-parts",
-    description: "Control arms, shock absorbers, ball joints, bush kits, and tie rods for maximum steering control and riding comfort.",
-    image: "https://images.unsplash.com/photo-1532581291347-9c39cf10a73c?auto=format&fit=crop&w=600&q=80",
+    description: "Parts designed for comfort, stability, and control.",
+    image: "https://i.pinimg.com/1200x/75/50/d9/7550d93b12985d9323c468d71f495bad.jpg",
     partsCount: 290
   },
   {
     id: "cat_lubricants",
     name: "Engine Oils & Lubricants",
     slug: "engine-oils-lubricants",
-    description: "Top-tier synthetic oils, gear lubricants, transmission fluids, and greases from world-acclaimed chemical manufacturers.",
-    image: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80",
+    description: "Quality oils and lubricants for engine protection.",
+    image: "https://i.pinimg.com/736x/18/e5/44/18e544a6364ca89a08574c41fc12c831.jpg",
     partsCount: 85
   },
   {
     id: "cat_service_kits",
     name: "Service Kits",
     slug: "service-kits",
-    description: "Complete all-in-one maintenance convenience packs combining essential filters, sparking plugs, and accessories per model.",
-    image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=600&q=80",
+    description: "Essential service parts for routine maintenance.",
+    image: "https://i.pinimg.com/1200x/13/b6/b6/13b6b66d391f170596760b1710293fd9.jpg",
     partsCount: 110
   },
   {
     id: "cat_electrical",
     name: "Electrical Parts",
     slug: "electrical-parts",
-    description: "Alternators, starter motors, car fuses, wire harnesses, sensors, and relays supporting stable vehicle electrics.",
-    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80",
+    description: "Electrical components for reliable vehicle function.",
+    image: "https://i.pinimg.com/236x/24/dd/cc/24ddccd1b27943d65ab1a6edb3484bad.jpg",
     partsCount: 195
   },
   {
     id: "cat_accessories",
     name: "Accessories",
     slug: "accessories",
-    description: "Premium floor mats, phone mounts, steering wheel covers, wiper blades, and lifestyle automobile styling additions.",
-    image: "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=600&q=80",
+    description: "Practical vehicle accessories for everyday use.",
+    image: "https://i.pinimg.com/736x/75/75/a8/7575a848b7bf469bcaf25bcb7fbdf1dd.jpg",
     partsCount: 150
   },
   {
     id: "cat_toyota",
     name: "Toyota Parts",
     slug: "toyota-parts",
-    description: "Dedicated replacement spares specialized for popular Toyota Hilux, Land Cruiser, Corolla, Wish, and Hiace vehicles.",
-    image: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=600&q=80",
+    description: "Parts and accessories for Toyota vehicles.",
+    image: "https://i.pinimg.com/1200x/c1/dd/d1/c1ddd1ea562ffdd6ad87957ae931b8f8.jpg",
     partsCount: 650
   },
   {
     id: "cat_nissan",
     name: "Nissan Parts",
     slug: "nissan-parts",
-    description: "Specialist genuine & quality aftermarket components for Hardbody NP300, X-Trail, Navara, and Patrol series.",
-    image: "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80",
+    description: "Parts and accessories for Nissan vehicles.",
+    image: "https://i.pinimg.com/736x/ff/5d/85/ff5d85ebde3df8f532c97ecb2d6299ab.jpg",
     partsCount: 430
   },
   {
     id: "cat_mazda",
     name: "Mazda Parts",
     slug: "mazda-parts",
-    description: "Engine components, steering mechanisms, and electrical parts customized precisely for Mazda BT-50, Demio, and CX series.",
-    image: "https://images.unsplash.com/photo-1615887023516-9b6bcd559e87?auto=format&fit=crop&w=600&q=80",
+    description: "Parts and accessories for Mazda vehicles.",
+    image: "https://i.pinimg.com/736x/ef/47/11/ef4711b69aced2ae50386fc9c81ee71d.jpg",
     partsCount: 320
   },
   {
     id: "cat_honda",
     name: "Honda Parts",
     slug: "honda-parts",
-    description: "Genuine OEM parts and sturdy equivalent options for Honda Fit, Civic, CR-V, and Accord motors.",
-    image: "https://images.unsplash.com/photo-1606575953902-2d5b613e7a3b?auto=format&fit=crop&w=600&q=80",
+    description: "Parts and accessories for Honda vehicles.",
+    image: "https://i.pinimg.com/736x/3b/1b/34/3b1b34ffab166eb34ea431062b97beea.jpg",
     partsCount: 220
+  },
+  {
+    id: "cat_ford",
+    name: "Ford Parts",
+    slug: "ford-parts",
+    description: "Parts and accessories for Ford vehicles.",
+    image: "https://i.pinimg.com/736x/fb/af/a3/fbafa317e1db7f2c0c19169511cd4e96.jpg",
+    partsCount: 250
   }
 ];
 
@@ -464,7 +472,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
 ];
 
 export const POPULAR_SEARCHES = [
-  "Brake Pads", "Bearings", "Fan Belts", "Radiators", "Batteries", "Filters", "Suspension", "Ignition Coils"
+  "Brake Pads", "Bearings", "Fan Belts", "Radiators", "Batteries", "Filters", "Suspension", "Ignition Coils", "Ford Parts"
 ];
 
 export function getWhatsAppUrl(text: string): string {

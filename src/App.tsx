@@ -490,8 +490,8 @@ export default function App() {
               <div className="relative bg-white rounded-3xl p-4 shadow-2xl border border-white/10 overflow-hidden transform rotate-2 hover:rotate-0 transition-transform duration-500">
                 <div className="relative h-64 sm:h-80 w-full overflow-hidden rounded-2xl bg-neutral-900 group">
                   <img
-                    src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80"
-                    alt="Premium Automotive Car Spare Parts Disc Brakes"
+                    src="https://i.pinimg.com/1200x/e0/75/42/e075427c0d643a35c44609e141e180c2.jpg"
+                    alt="Heavy Duty Rotors - Durable rotors built for strong braking performance."
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
@@ -601,48 +601,50 @@ export default function App() {
               <div
                 key={cat.id}
                 onClick={() => handleCategorySelect(cat.slug)}
-                className="group relative bg-[#F5F7FA] rounded-2xl shadow-sm hover:shadow-xl border border-neutral-200 hover:border-[#D71920] overflow-hidden transform hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between"
+                className="group relative h-96 rounded-2xl shadow-md hover:shadow-2xl overflow-hidden transform hover:-translate-y-1.5 transition-all duration-300 cursor-pointer flex flex-col justify-end p-6 border border-neutral-200/50"
               >
-                <div>
-                  {/* Decorative Thumbnail block with overlay */}
-                  <div className="h-40 w-full overflow-hidden relative bg-neutral-900">
-                    <img
-                      src={cat.image}
-                      alt={cat.name}
-                      referrerPolicy="no-referrer"
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                {/* Background Image with covering crop and lazy-loading */}
+                <img
+                  src={cat.image}
+                  alt={cat.name || "Category spare parts"}
+                  loading="lazy"
+                  referrerPolicy="no-referrer"
+                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                
+                {/* Subtle rich dark gradient overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/55 to-black/15 transition-opacity duration-300 group-hover:opacity-90 z-10" />
+                
+                {/* Available / Ask on WhatsApp Badge */}
+                <div className="absolute top-4 right-4 z-20">
+                  <span className="bg-emerald-600/90 backdrop-blur-sm text-white text-[10px] font-mono font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">
+                    Available
+                  </span>
+                </div>
+
+                {/* Content Container */}
+                <div className="relative z-20 space-y-3 text-left">
+                  {/* Category Title */}
+                  <h3 className="text-base md:text-lg font-bold text-white tracking-tight group-hover:text-[#D71920] transition-colors leading-snug">
+                    {cat.name}
+                  </h3>
+                  
+                  {/* Category Short Description */}
+                  <p className="text-neutral-300 text-xs leading-relaxed line-clamp-2">
+                    {cat.description}
+                  </p>
+                  
+                  {/* View Parts Button / Link */}
+                  <div className="pt-1 flex items-center justify-between">
+                    <span className="bg-[#D71920] group-hover:bg-[#061B45] text-white text-xs font-bold px-4 py-2 rounded-xl transition-all flex items-center gap-1.5">
+                      View Parts <ChevronRight size={13} className="transform group-hover:translate-x-0.5 transition-transform" />
+                    </span>
                     
-                    {/* Item count tag */}
                     {cat.partsCount && (
-                      <span className="absolute top-3 right-3 bg-white/20 backdrop-blur-md text-white text-[10px] font-mono font-bold px-2.5 py-1 rounded-md">
+                      <span className="text-[10px] text-neutral-400 font-mono">
                         {cat.partsCount}+ Spares
                       </span>
                     )}
-
-                    {/* Short Category display stamp */}
-                    <div className="absolute bottom-3 left-3 bg-[#D71920] text-white text-[9px] font-mono font-semibold uppercase px-2 py-0.5 rounded">
-                      Category Tile
-                    </div>
-                  </div>
-
-                  <div className="p-5">
-                    <h3 className="text-base font-bold text-[#061B45] group-hover:text-[#D71920] transition-colors line-clamp-1">
-                      {cat.name}
-                    </h3>
-                    <p className="text-neutral-500 text-xs mt-2 line-clamp-2 leading-relaxed">
-                      {cat.description}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="p-5 pt-0 border-t border-neutral-50 mt-3 flex items-center justify-between">
-                  <span className="text-xs font-bold text-[#003A8C] uppercase tracking-wider block">
-                    Browse Catalog
-                  </span>
-                  <div className="h-7 w-7 rounded-full bg-neutral-100 group-hover:bg-[#D71920] group-hover:text-white text-[#061B45] flex items-center justify-center transition-colors">
-                    <ChevronRight size={14} />
                   </div>
                 </div>
               </div>
@@ -721,7 +723,7 @@ export default function App() {
                       <label className="text-xs font-bold text-neutral-700 block mb-1">Vehicle Make *</label>
                       <input
                         type="text"
-                        placeholder="e.g. Toyota, Nissan"
+                        placeholder="e.g. Toyota, Nissan, Ford"
                         required
                         value={partsFinderData.make}
                         onChange={(e) => setPartsFinderData({ ...partsFinderData, make: e.target.value })}
