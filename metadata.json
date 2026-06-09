@@ -1,0 +1,6 @@
+{
+  "name": "Premier Motor Spares Zimbabwe",
+  "description": "Premium automotive spare parts retailer in Zimbabwe. Reliable Parts, Trusted Service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
